@@ -1,1 +1,5 @@
-Welcome to the template-tp-grupalGrupo02 wiki!
+#75.10 Técnicas de diseño
+
+###Trabajo práctico grupal
+###Ayudante: César Buffevant
+
