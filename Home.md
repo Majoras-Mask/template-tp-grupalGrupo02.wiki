@@ -3,3 +3,11 @@
 ###Trabajo práctico grupal
 ###Ayudante: César Buffevant
 
+|Integrantes|
+|--------------------|
+|Addin, Kevin        |
+|Cancellara, Fernando|
+|Guzelj, Germán      |
+|Rocha, Sebastián    |
+|Tejedor, Manuel     |
+|Venesio,Mariano     |
