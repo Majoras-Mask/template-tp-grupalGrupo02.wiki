@@ -1,7 +1,9 @@
 # Cliente
 
 Una vez iniciado el cliente, uno va a poder unirse a un juego mediante el comando:
+
 `connect 127.0.0.1:<PORT>`
+
 Y ahí se podrá interactuar con el juego mediante comandos.
 Para salir del juego, se utiliza el siguiente comando:
 
