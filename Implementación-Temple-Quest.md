@@ -9,3 +9,4 @@
 * La soga tiene las mismas condiciones que la barca en el enigma, no se puede llevar mas de un componente por vez.
 * También se tiene la condición de que no se puede dejar al mono en la orilla con una pieza de los pilares, ya que se la robaría y huiría.
 * Hablarle al arqueólogo funcionaría como hablarle al ladrón, pero en vez de sacarnos todos los items, nos sacaría solo el disco y nos dejaría vivir.
+* Al estar envenenado, si decidimos salir por la última puerta, moriríamos, perdiendo el juego. Tal y como sucede en el Treasure Quest.
