@@ -10,3 +10,17 @@
 * También se tiene la condición de que no se puede dejar al mono en la orilla con una pieza de los pilares, ya que se la robaría y huiría.
 * Hablarle al arqueólogo funcionaría como hablarle al ladrón, pero en vez de sacarnos todos los items, nos sacaría solo el disco y nos dejaría vivir.
 * Al estar envenenado, si decidimos salir por la última puerta, moriríamos, perdiendo el juego. Tal y como sucede en el Treasure Quest.
+
+# Cambios necesarios para soportar el juego
+
+Con el código tal cuál se ha presentado en la primera entrega tendríamos ciertas partes fáciles (mono, recovecos, esqueletos, arqueólogo, entre otros), y otras partes que para soportarlas deberíamos modificar el código, ya que no son lo suficientemente genéricos (ejemplo, hanoi es un juego aparte en la primer entrega).
+
+### Problemas
+
+* El hanoi es un juego aparte. Deberíamos generalizar para poder lograrlo con componentes y comportamientos, más que como una clase aislada con la lógica.
+
+* Ciertos comportamientos de los items nos obligaría a crear nuevas clases. Se ha pensado que es mejor tener polymorfismo por composición más que por herencia para salvar este problema.
+
+### Soluciones
+
+* Para la creación de cuartos con objetos, ya está implementado, ya que uno puede crear un objeto Room, e ir agregandole objetos componentes.
