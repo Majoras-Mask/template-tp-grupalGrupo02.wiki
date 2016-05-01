@@ -17,10 +17,10 @@ Con el código tal cuál se ha presentado en la primera entrega tendríamos cier
 
 ### Problemas
 
-* El hanoi es un juego aparte. Deberíamos generalizar para poder lograrlo con componentes y comportamientos, más que como una clase aislada con la lógica.
+* El hanoi y el problema de la oveja son juegos aparte. Deberíamos generalizar para poder lograrlo con componentes y comportamientos, más que como una clase aislada con la lógica. Habría que hacer que los discos de Hanoi y los animales sean objetos pickeables.
 
-* Ciertos comportamientos de los items nos obligaría a crear nuevas clases. Se ha pensado que es mejor tener polymorfismo por composición más que por herencia para salvar este problema.
+* Ciertos comportamientos de los items nos obligaría a crear nuevas clases. Se ha pensado que es mejor tener polimorfismo por composición más que por herencia para salvar este problema.
 
 ### Soluciones
 
-* Para la creación de cuartos con objetos, ya está implementado, ya que uno puede crear un objeto Room, e ir agregandole objetos componentes.
+* Para la creación de cuartos con objetos, ya está implementado, ya que uno puede crear un objeto Room, e ir agregandole objetos componentes. Se debe crear una clase que herede del comportamiento genérico de ZorkTypeGame. Redefiniendo la condición de victoria (checkIfFinished), establecemos cuando es que el juego se ha ganado.
