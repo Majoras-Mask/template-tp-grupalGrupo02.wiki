@@ -4,3 +4,6 @@ El sistema se compone por el servidor, el cliente y los juegos. Los juegos tiene
 
 
 ![Diagrama Server](http://i.imgur.com/DjlL2QU.png?1)
+
+Los comandos de los juegos se procesan con el patron Chain of responsibility
+
