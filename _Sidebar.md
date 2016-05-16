@@ -8,19 +8,17 @@
 
 [Explicacóin iteracion 1](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
 
+Vistas 4+1:
 
+* [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
 
-[Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
+* [Process view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Process-view)
 
-[Process view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Process-view)
+* [Development view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view)
 
-[Development view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view)
+* [Physical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Physical-view)
 
-[Physical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Physical-view)
-
-[Scenarios](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Scenarios)
-
-
+* [Scenarios](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Scenarios)
 
 [Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
 
