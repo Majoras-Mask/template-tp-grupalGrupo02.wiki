@@ -5,5 +5,5 @@ El sistema se compone por el servidor, el cliente y los juegos. Los juegos tiene
 
 ![Diagrama Server](http://i.imgur.com/DjlL2QU.png?1)
 
-Los comandos de los juegos se procesan con el patron Chain of responsibility. A su vez se utilizó el patron command para diseñar la acción que quiera llevar a cabo cada cliente, ya sea "pick stick" o "open door". Finalmente al momento de la creación de un juego se implementó un Factory Method el cual llama un Builder para la construcción de cada juego.
+Los comandos de los juegos se procesan con el patron Chain of responsibility. A su vez se utilizó el patron Command para diseñar la acción que quiera llevar a cabo cada cliente, ya sea "pick stick" o "open door", el Chain of responsibility los procesa y utiliza el respectivo Command para devolver la respuesta. Finalmente al momento de la creación de un juego se implementó un Factory Method el cual llama un Builder para la construcción de cada juego.
 
