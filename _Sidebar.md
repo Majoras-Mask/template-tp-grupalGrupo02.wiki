@@ -8,7 +8,7 @@
 
 [Explicacóin iteracion 1](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
 
-Vistas 4+1:
+Vistas 4+1 (1era iteracion):
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
 
