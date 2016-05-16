@@ -2,9 +2,13 @@
 
 [Workflow](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Workflow-Utilizado)
 
+[Modo de uso](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Modo-de-uso)
+
 [Analisis Temple Quest](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Analisis-del-Temple-Quest)
 
 [Explicacóin iteracion 1](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
+
+
 
 [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
 
@@ -15,3 +19,9 @@
 [Physical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Physical-view)
 
 [Scenarios](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Scenarios)
+
+
+
+[Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
+
+
