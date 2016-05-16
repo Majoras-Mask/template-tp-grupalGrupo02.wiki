@@ -1,6 +1,6 @@
 ##Process view
 iugiug
 
-![](http://imgur.com/BIxXNN7)
+![](http://i.imgur.com/BIxXNN7.png)
 
-![](http://imgur.com/6Duyc2e)
+![](http://i.imgur.com/6Duyc2e.png)
