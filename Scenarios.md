@@ -2,4 +2,4 @@
 
 ###Diagrama de Casos de uso:
 
-![](http://imgur.com/HccnQ9S)
+![](http://i.imgur.com/HccnQ9S.png)
