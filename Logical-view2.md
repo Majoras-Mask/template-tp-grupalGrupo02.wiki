@@ -1,6 +1,6 @@
 #Logical view
 
-![](http://i.imgur.com/uToIdIO.png)
+![Paquete Behavior](http://i.imgur.com/uToIdIO.png)
 
 ![](http://i.imgur.com/ki0nBPL.png)
 
