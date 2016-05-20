@@ -10,7 +10,7 @@ En este paquete tenemos los distintos comportamientos genéricos, como es Pick, 
 
 ![game](http://i.imgur.com/ki0nBPL.png)
 
-En este paquete tenemos la condición de victoria
+En este paquete tenemos la condición de victoria, derrota, estado del juego, 
 
 ###Paquete GameComponent:
 ![componentInterface](http://i.imgur.com/PoQeb8f.png)
