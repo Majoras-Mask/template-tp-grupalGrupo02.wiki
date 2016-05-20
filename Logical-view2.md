@@ -1,6 +1,11 @@
 #Logical view
 
+###Paquete behavior:
+
 ![](http://i.imgur.com/uToIdIO.png)
+
+En este paquete, tenemos los distintos comportamientos genericos, como es Pick, LookAround, Drop, Cross.
+
 
 ![](http://i.imgur.com/ki0nBPL.png)
 
