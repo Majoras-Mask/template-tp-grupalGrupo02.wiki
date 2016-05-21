@@ -20,6 +20,8 @@ Vistas 4+1 (1era iteracion):
 
 * [Scenarios](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Scenarios)
 
+[Iteración 2: impacto sobre el motor.](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Iteraci%C3%B3n-2%2C-impacto-sobre-el-motor-de-juegos)
+
 [Vistas 4+1 (2da iteracion):](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vistas-4-1-%282da-iteracion%29)
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view2)
