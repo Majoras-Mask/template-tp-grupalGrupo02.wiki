@@ -1,0 +1,3 @@
+Para modelar el paso del tiempo (tomándolo a este, no como el tiempo real, sino como cantidad de acciones hechas), se podría modelizar fácilmente aplicando un pequeño contador y un override en el game, para que cada acción realizada lo decremente en uno. Pero la parte negativa es que habría que redefinir un método del game.
+
+Para realizar el movimiento aleatorio del bibliotecario, éste debería conocer todas las habitaciones disponibles en el juego y saber cómo estas están conectadas. Aquí también deberíamos tener un override en el game para soportar ese comportamiento.
