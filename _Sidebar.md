@@ -20,7 +20,7 @@ Vistas 4+1 (1era iteracion):
 
 * [Scenarios](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Scenarios)
 
-Vistas 4+1 (2da iteracion):
+[Vistas 4+1 (2da iteracion):](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vistas-4-1-%282da-iteracion%29)
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view2)
 
