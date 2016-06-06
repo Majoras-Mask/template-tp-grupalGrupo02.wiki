@@ -26,6 +26,8 @@ Vistas 4+1 (1era iteracion):
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view2)
 
+* [Process view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Process-View2)
+
 * [Development view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view2)
 
 [Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
