@@ -12,7 +12,7 @@ Se ha utilizado este patrón para crear de a poco los juegos. Agregar un jugador
 
 
 # Factory Method
-Se ha utilizado este método para la creación de los juegos. Ya que todos tienen métodos similares necesarios.
+Se ha utilizado este patrón para la creación de los juegos. Ya que todos tienen métodos similares necesarios.
 
 ### Ventajas
 * Sirve para la creación de los juegos.
@@ -23,3 +23,16 @@ Se ha utilizado este método para la creación de los juegos. Ya que todos tiene
 * Cada clase distinta debe implementar su constructor.
 * Suele ser utilizada con el patrón builder para mayor abstracción.
 * Todos los objetos creados deben seguir la misma estructura definida por el creador.
+
+
+
+# Command
+Se ha utilizado este patrón para realizar las acciones de los jugadores, utilizando una misma interfaz común a ellas.
+
+### Ventajas
+* Ejecutar una operación a un objeto sin tener que utilizar ifs.
+* Crea una interfaz común para las clases que utilicen este patrón.
+* Permite extender el modelo sin necesidad de modificar clases ya existentes.
+
+### Desventajas
+* A simple vista uno no puede saber qué acción se va a realizar. Depende del objeto pasado
