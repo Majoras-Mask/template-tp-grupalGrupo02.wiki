@@ -36,3 +36,15 @@ Se ha utilizado este patrón para realizar las acciones de los jugadores, utiliz
 
 ### Desventajas
 * A simple vista uno no puede saber qué acción se va a realizar. Depende del objeto pasado
+
+
+# Chain of Responsibility 
+Se ha utilizado este patrón para evitar el uso de ifs anidados por cada elemento diferente que se quisiera agregar al proyecto.
+
+### Ventajas
+* Se le da la posibilidad a más de un objeto responder a la petición solicitada.
+* Si nadie podía consumir la petición, se llegaba a una respuesta default.
+
+### Desventajas
+* Se violaba el principio de abierto cerrado. Por cada posible nuevo receptor, debía modificarse la lista de posibles actuadores.
+* Poco escalable
