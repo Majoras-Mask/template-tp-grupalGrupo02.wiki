@@ -1,4 +1,5 @@
 # Builder
+Se ha utilizado este patrón para crear de a poco los juegos. Agregar un jugador, agregar un cuarto.
 
 ### Ventajas
 * Define una interfaz común para la creación de clases concretas.
@@ -11,6 +12,7 @@
 
 
 # Factory Method
+Se ha utilizado este método para la creación de los juegos. Ya que todos tienen métodos similares necesarios.
 
 ### Ventajas
 * Sirve para la creación de los juegos.
