@@ -6,9 +6,9 @@
 
 [Análisis Temple Quest](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Analisis-del-Temple-Quest)
 
-[Explicación iteración 1](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
 
 Vistas 4+1 (1era iteración):
+* [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
 
@@ -23,6 +23,7 @@ Vistas 4+1 (1era iteración):
 [Iteración 2: impacto sobre el motor.](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Iteraci%C3%B3n-2%2C-impacto-sobre-el-motor-de-juegos)
 
 Vistas 4+1 (2da iteración):
+* [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vistas-4-1-%282da-iteraci%C3%B3n%29) 
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view2)
 
