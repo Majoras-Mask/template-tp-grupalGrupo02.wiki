@@ -4,11 +4,12 @@
 
 * [Modo de uso](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Modo-de-uso)
 
-[Análisis Temple Quest](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Analisis-del-Temple-Quest)
+* [Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
 
-
-Vistas 4+1 (1era iteración):
+Primera Iteración:
 * [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
+
+* [Análisis Temple Quest](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Analisis-del-Temple-Quest)
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view)
 
@@ -22,10 +23,10 @@ Vistas 4+1 (1era iteración):
 
 
 
-Vistas 4+1 (2da iteración):
+Segunda Iteración:
 * [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vistas-4-1-%282da-iteraci%C3%B3n%29) 
 
-[Impacto sobre el motor.](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Iteraci%C3%B3n-2%2C-impacto-sobre-el-motor-de-juegos)
+* [Impacto sobre el motor.](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Iteraci%C3%B3n-2%2C-impacto-sobre-el-motor-de-juegos)
 
 * [Logical view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-view2)
 
@@ -33,9 +34,7 @@ Vistas 4+1 (2da iteración):
 
 * [Development view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view2)
 
-[Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
-
-Vistas 4+1 (3ra iteración):
+Tercera Iteración:
 * [Logical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-View-IT3)
 
 
