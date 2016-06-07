@@ -32,4 +32,7 @@ Vistas 4+1 (2da iteración):
 
 [Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
 
+Vistas 4+1 (3ra iteración):
+* [Logical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-View-IT3)
+
 
