@@ -6,6 +6,8 @@
 
 * [Misión](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Misi%C3%B3n)
 
+* Conclusiones
+
 Primera Iteración:
 * [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-1)
 
@@ -42,3 +44,9 @@ Tercera Iteración:
 * [Logical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-View-IT3)
 
 * [Development View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view-iteraci%C3%B3n-3)
+
+* Process View
+
+* [Physical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vista-f%C3%ADsica-iteraci%C3%B3n-3)
+
+* Scenarios
