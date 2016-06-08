@@ -34,7 +34,11 @@ Segunda Iteración:
 
 * [Development view](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view2)
 
+
 Tercera Iteración:
+
+* [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-3) 
+
 * [Logical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-View-IT3)
 
 
