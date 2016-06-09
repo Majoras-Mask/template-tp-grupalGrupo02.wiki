@@ -45,8 +45,5 @@ Tercera Iteración:
 
 * [Development View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view-iteraci%C3%B3n-3)
 
-* Process View
-
 * [Physical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Vista-f%C3%ADsica-iteraci%C3%B3n-3)
 
-* Scenarios
