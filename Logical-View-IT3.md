@@ -25,6 +25,8 @@ Aquí podemos ver las distintas acciones. La idea fue hacer acciones lo más ele
 ## Diagram paquete values
 ![Paquete Values](http://i.imgur.com/GUsIMVb.png)
 
+Dos posibles valores. ValueConstant para valores constantes. ValueFromProperty para valores obtenidos de un  property de un objeto en particular.
+
 ## Diagrama de secuencia para la ejecución de un comando
 ![Diagrama de secuencia](http://i.imgur.com/Almq3kV.png)
 
