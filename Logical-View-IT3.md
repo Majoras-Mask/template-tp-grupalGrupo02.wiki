@@ -1,18 +1,32 @@
 # Vista Lógica del Modelo
 
 ## Diagrama global del paquete engine
-![Globlal View](http://i.imgur.com/gEDJtlU.png)
+![Globlal View](http://i.imgur.com/4i6dbEW.png)
 
 Aquí tenemos una vista global de los paquetes y clases de nuestro paquete, a continuación pondremos una vista más detallada sobre paquetes de interés.
 
 ## Diagrama del paquete conditions
 
-![Paquete conditions](http://i.imgur.com/MLYtp7B.png)
+![Paquete conditions](http://i.imgur.com/RCel8nP.png)
 
 Aquí podemos ver la nueva implementación de las condiciones del engine. Completamente distinta a la anterior.
 
 ## Diagrama paquete timer
 
-![Paquete timer](http://i.imgur.com/DgrxURk.png)
+![Paquete timer](http://i.imgur.com/6JXis2C.png)
 
 Para esta iteración se agregó la noción del tiempo en el engine. Esta clases modelan tal comportamiento.
+
+## Diagrama paquete actions
+![Paquete Action](http://i.imgur.com/Bfr4fCh.png)
+
+Aquí podemos ver las distintas acciones. La idea fue hacer acciones lo más elementales posible.
+
+## Diagram paquete values
+![Paquete Values](http://i.imgur.com/GUsIMVb.png)
+
+## Diagrama de secuencia para la ejecución de un comando
+![Diagrama de secuencia](http://i.imgur.com/Almq3kV.png)
+
+## Diagrama de secuencia para los timers
+![Diagrama de secuencia de timers](http://i.imgur.com/kAIjo0t.png)
