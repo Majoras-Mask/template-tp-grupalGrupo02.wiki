@@ -30,5 +30,7 @@ Dos posibles valores. ValueConstant para valores constantes. ValueFromProperty p
 ## Diagrama de secuencia para la ejecución de un comando
 ![Diagrama de secuencia](http://i.imgur.com/Almq3kV.png)
 
+Para la ejecución de un comando, se itera sobre todos los comandos, hasta que matchea sobre uno de ellos. Luego de esto, el comando verifica cuáles de sus condiciones se cumplen, para ejecutar la acción asociada a esa condición y devolver la respuesta asociada a esa condición.
+
 ## Diagrama de secuencia para los timers
 ![Diagrama de secuencia de timers](http://i.imgur.com/kAIjo0t.png)
