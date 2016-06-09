@@ -34,3 +34,6 @@ Para la ejecución de un comando, se itera sobre todos los comandos, hasta que m
 
 ## Diagrama de secuencia para los timers
 ![Diagrama de secuencia de timers](http://i.imgur.com/kAIjo0t.png)
+
+Para el manejo del paso del tiempo, la idea es tener un hilo auxiliar que se encargue cada cierto tiempo de llamar al método update del juego. Dentro de este método, se actualizan todos los timers para que si alguno expiró pueda realizarse la ejecución del mismo.
+Luego de esto, se chequea las condiciones de victoria y las condiciones de derrota.
