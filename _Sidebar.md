@@ -41,6 +41,7 @@ Tercera Iteración:
 
 * [Introducción](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-dise%C3%B1o-Iteraci%C3%B3n-3) 
 
+* [Explicación iteración](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Explicaci%C3%B3n-iteraci%C3%B3n)
 * [Logical View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Logical-View-IT3)
 
 * [Development View](https://github.com/Majoras-Mask/template-tp-grupalGrupo02/wiki/Development-view-iteraci%C3%B3n-3)
