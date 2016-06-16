@@ -42,8 +42,10 @@ Para la creación de un objeto en el juego se debe hacer lo siguiente:
 
 Para el agregado de jugadores, se usa el mismo comando, pero se debe indicarle al juego que es un jugador para que lo contemple en el listado de jugadores disponibles para la ejecución de comandos.
 
-    ObjectInterface player = new ObjectConcrete("player1");
-    game.addPlayer(player);
+    ObjectInterface player1 = new ObjectConcrete("player1");
+    ObjectInterface player2 = new ObjectConcrete("player2");
+    game.addPlayer(player1);
+    game.addPlayer(player2);
 
 ### Acciones
 Hay distintos tipos de acciones, la idea fue tratar de que fuesen lo más elementales posibles.
