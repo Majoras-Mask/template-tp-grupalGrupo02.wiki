@@ -32,6 +32,8 @@ Una vez hecho esto, los comandos que tenemos disponibles son:
 
 ## Engine
 
+Para crear un juego dado, debemos generar un jar que contenga una clase GameBuilder, que se encargue de generar el juego correspondiente.
+
 Para la creación de un juego propio contamos con el GameConcrete, las distintas acciones, condiciones y comandos disponibles.
 
 ### Objetos
