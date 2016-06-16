@@ -78,4 +78,63 @@ Tenemos:
 * ValuePrintItems: Devuelve una impresión de los items contenidos en un objeto dado. Utilizado por ejemplo para ver los items del jugador, en el look around, etc.
 
 ### Comandos
+Tenemos dos tipos de comandos.
+* CommandConcrete: Por ejemplo
+
+        Command command = new CommandConcrete("comando exacto");
+        game.addCommand(command);
+
+    Para ejecutar un comando de este estilo, el usuario debe ingresar exactamente "comando exacto". Caso contrario, no se producirá el match.
+* CommandConcreteRegex: En este tipo de comandos, el usuario podría ejecutar "aaaa comando exacto bbb", y matchearía igual, considerando el ejemplo anterior.
+    El objetivo principal de este comando es poder utilizar expresiones para luego operar con objetos, ejemplo:
+
+        Command command = new CommandConcreteRegex("pick (objeto)");
+        game.addCommand(command);
+
+    De esta forma, cuando seteamos las condiciones y acciones, las haremos en base a "(objeto)" y podremos codificarlo solo una vez, en lugar de estar especificando "pick llave", "pick manzana", etc.
+
+
+La forma de operar con los comandos es haciendo uso del siguiente método:
+
+`void setCondition(Condition condition, Element toExecute, Value response)`
+
+Se puede llamar muchas veces a este método. 
+
+La idea es la siguiente: Por cada condición ingresada se verificará si se cumple, en cuyo caso se ejecutará el elemento "toExecute", y se devolverá al usuario la respuesta "response". Una vez que se cumple una condición, deja de analizarse las restantes condiciones. 
+Si no se cumple ninguna "condition", no se ejecutará ninguna acción, devolviendole al usuario un mensaje predeterminado de que no se pudo realizar la ejecución.
+
+Para un ejemplo integrador, hagamos que si el bibliotecarió está dormido, se lo despierte.
+    
+    /* Creación del comando */
+    Command command = new CommandConcrete("despertar bibliotecario");
+    game.addCommand(command);
+
+    /* Creación de condición */
+    Value bibliotecario = new ValueConstant("bibliotecario");
+    Value propertyBibliotecario = new ValueConstant("dormido");
+    Value valueDormido = new ValueConstant("si");
+    Value valueNoDormido = new ValueConstant("no");
+    Condition condition = new ConditionPropertyEquals(bibliotecario, propertyBibliotecario, valueDormido);
+    Condition conditionAlwaysTrue = new ConditionAlwaysTrue();
+
+    /* Creación de acción */
+    Action action = new ActionSetProperty(bibliotecario, propertyBibliotecario, valueNoDormido);
+    Action nullAction = new ActionNull();
+
+    /* Respuesta a devolver en caso de que se lo despierte */
+    Value response = new ValueConstant("Despertaste al bibliotecario. Bien hecho ;)");
+    Value responseYaDespierto = new ValueConstant("Ya estaba despierto.");
+
+    /* Configuración del comando */
+    command.setCondition(
+        condition,
+        action,
+        response
+    );
+    /* Para el caso de que esté despierto, devolvemos un mensaje amigable */
+    command.setCondition(
+        conditionAlwaysTrue,
+        nullAction,
+        responseYaDespierto
+    );
 
