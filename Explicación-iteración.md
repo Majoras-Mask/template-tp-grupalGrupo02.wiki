@@ -138,3 +138,31 @@ Para un ejemplo integrador, hagamos que si el bibliotecarió está dormido, se l
         responseYaDespierto
     );
 
+### Timers
+Por el momento tenemos solo dos tipos de timers implementados.
+* TimerConcrete: Es un timer que se ejecuta luego de que haya pasado una cierta cantidad de tiempo especificado. Luego de esto, este timer deja de servir.
+* PeriodicTimer: Este timer es periodico, es decir que se ejecuta cada cierta cantidad de tiempo especificado. Nunca deja de servir este timer.
+
+El mecanismo de uso de los timers es idéntico a los comandos. Se especifica una condición, una acción, y una respuesta que será una notificación enviada a todos los jugadores.
+
+Ejemplo de uso, despertamos al bibliotecario despues de 2 segundos(2000 milisegundos):
+    /* Creación del timer */
+    Timer timer = new TimerConcrete(2000);
+    game.addTimer(timer);
+
+    /* Creación de condición */
+    Condition conditionAlwaysTrue = new ConditionAlwaysTrue();
+
+    /* Creación de acción */
+    Action action = new ActionSetProperty(bibliotecario, propertyBibliotecario, valueNoDormido);
+
+    /* Respuesta a devolver en caso de que se lo despierte */
+    Value response = new ValueConstant("Atención todos!. Se despertó el bibliotecario");
+
+    /* Configuración del comando */
+    timer.setCondition(
+        conditionAlwaysTrue,
+        action,
+        response
+    );
+
