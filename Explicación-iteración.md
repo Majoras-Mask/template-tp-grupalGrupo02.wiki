@@ -146,6 +146,7 @@ Por el momento tenemos solo dos tipos de timers implementados.
 El mecanismo de uso de los timers es idéntico a los comandos. Se especifica una condición, una acción, y una respuesta que será una notificación enviada a todos los jugadores.
 
 Ejemplo de uso, despertamos al bibliotecario despues de 2 segundos(2000 milisegundos):
+
     /* Creación del timer */
     Timer timer = new TimerConcrete(2000);
     game.addTimer(timer);
