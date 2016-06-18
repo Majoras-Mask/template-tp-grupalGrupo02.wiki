@@ -21,11 +21,8 @@ Para levantar un servidor debemos:
 Una vez hecho esto, los comandos que tenemos disponibles son:
 * load game: El modo de uso de load game es el siguiente:
 
-`> load game`
+`> load game tp3.jar`
 
-`Server> Please provide a path to a game Jar.`
-
-`> tp3.jar`
 
 * close port: Para cerrar un puerto dado.
 * exit: Para finalizar la ejecución del servidor.
