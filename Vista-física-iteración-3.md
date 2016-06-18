@@ -1,6 +1,6 @@
 # Vista física
 
-El sistema está dividido en dos partes, el cliente que se conecta al servidor por medio del par <ip><puerto> y el servidor. El servidor puede tener varios puertos distintos escuchando. Además es el encargado de cargar un juego desde un jar. Una vez que el servidor recibe una instrucción de algún cliente, se conecta con el juego asignado a ese puerto para que atienda las peticiones recibidas por parte de los clientes.
+El sistema está dividido en dos partes, el cliente que se conecta al servidor por medio del par \<ip> \<puerto>. El servidor puede tener varios puertos distintos escuchando. Además es el encargado de cargar un juego desde un jar. Una vez que el servidor recibe una instrucción de algún cliente, se conecta con el juego asignado a ese puerto para que atienda las peticiones recibidas por parte de los clientes.
 
 ### Cliente
 
